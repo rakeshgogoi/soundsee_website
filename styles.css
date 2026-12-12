@@ -474,3 +474,8 @@ th { color: var(--text); font-weight: 600; font-size: 13px; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Trailer links (feature card button + small catalogue link) */
+.btn-sm { padding: 10px 16px; font-size: 13.5px; align-self: flex-start; margin-top: 14px; }
+.trailer-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--gold-2); }
+.trailer-link:hover { color: var(--gold); text-decoration: underline; }
